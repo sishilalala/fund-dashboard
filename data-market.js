@@ -3,536 +3,536 @@ const FUND_DATA_MARKET = {
     {
       "code": "000001",
       "name": "上证指数",
-      "price": 3664.02,
-      "change_pct": -0.1,
-      "change_amt": -3.74,
-      "volume": 728719919026.6,
-      "high": 3673.76,
-      "low": 3649.47,
-      "open": 3657.99,
-      "prev_close": 3667.76,
-      "amplitude": 0.66
+      "price": 3618.69,
+      "change_pct": -1.24,
+      "change_amt": -45.33,
+      "volume": 934160268199.5,
+      "high": 3685.62,
+      "low": 3607.62,
+      "open": 3685.62,
+      "prev_close": 3664.02,
+      "amplitude": 2.13
     },
     {
       "code": "399001",
       "name": "混证成指",
-      "price": 11035.2,
-      "change_pct": -0.25,
-      "change_amt": -27.23,
-      "volume": 899550389525.6877,
-      "high": 11145.64,
-      "low": 10996.98,
-      "open": 11010.16,
-      "prev_close": 11062.43,
-      "amplitude": 1.34
+      "price": 10701.06,
+      "change_pct": -3.03,
+      "change_amt": -334.14,
+      "volume": 1089100414192.45,
+      "high": 11147.61,
+      "low": 10701.06,
+      "open": 11090.49,
+      "prev_close": 11035.2,
+      "amplitude": 4.05
     },
     {
       "code": "399006",
       "name": "创业板指",
-      "price": 2464.51,
-      "change_pct": -0.8,
-      "change_amt": -19.79,
-      "volume": 428140551523.28,
-      "high": 2503.83,
-      "low": 2455.04,
-      "open": 2464.46,
-      "prev_close": 2484.3,
-      "amplitude": 1.96
+      "price": 2354.09,
+      "change_pct": -4.48,
+      "change_amt": -110.42,
+      "volume": 524088869424.54,
+      "high": 2502.82,
+      "low": 2354.09,
+      "open": 2483.87,
+      "prev_close": 2464.51,
+      "amplitude": 6.03
     },
     {
       "code": "000300",
       "name": "沪深300",
-      "price": 4059.93,
-      "change_pct": -0.4,
-      "change_amt": -16.16,
-      "volume": 375097697005.0,
-      "high": 4075.64,
-      "low": 4045.48,
-      "open": 4058.42,
-      "prev_close": 4076.09,
-      "amplitude": 0.74
+      "price": 4005.79,
+      "change_pct": -1.33,
+      "change_amt": -54.14,
+      "volume": 530201972317.5,
+      "high": 4085.97,
+      "low": 3992.69,
+      "open": 4085.97,
+      "prev_close": 4059.93,
+      "amplitude": 2.3
     },
     {
       "code": "000688",
       "name": "科创50",
-      "price": 1383.2,
-      "change_pct": -1.04,
-      "change_amt": -14.54,
-      "volume": 87249402367.4,
-      "high": 1399.98,
-      "low": 1373.1,
-      "open": 1382.1,
-      "prev_close": 1397.74,
-      "amplitude": 1.92
+      "price": 1361.08,
+      "change_pct": -1.6,
+      "change_amt": -22.12,
+      "volume": 125706831999.0,
+      "high": 1416.28,
+      "low": 1356.61,
+      "open": 1408.16,
+      "prev_close": 1383.2,
+      "amplitude": 4.31
     },
     {
       "code": "000016",
       "name": "上证50",
-      "price": 2832.44,
-      "change_pct": -0.23,
-      "change_amt": -6.56,
-      "volume": 99221826567.9,
-      "high": 2836.15,
-      "low": 2817.26,
-      "open": 2828.91,
-      "prev_close": 2839.0,
-      "amplitude": 0.67
+      "price": 2822.7,
+      "change_pct": -0.34,
+      "change_amt": -9.74,
+      "volume": 155190150726.7,
+      "high": 2850.03,
+      "low": 2809.01,
+      "open": 2850.03,
+      "prev_close": 2832.44,
+      "amplitude": 1.45
     },
     {
       "code": "899050",
       "name": "北证50",
-      "price": 879.5,
-      "change_pct": -0.06,
-      "change_amt": -0.49,
-      "volume": 16174322666.0,
-      "high": 891.75,
-      "low": 869.33,
-      "open": 873.63,
-      "prev_close": 879.99,
-      "amplitude": 2.55
+      "price": 829.12,
+      "change_pct": -5.73,
+      "change_amt": -50.38,
+      "volume": 17053099208.0,
+      "high": 888.93,
+      "low": 829.12,
+      "open": 882.23,
+      "prev_close": 879.5,
+      "amplitude": 6.8
     }
   ],
   "industry_boards": [
     {
-      "name": "化工行业",
-      "stock_count": 150,
-      "change_pct": 1.98,
-      "volume": 4223171920,
-      "amount": 50436118223,
-      "leader_name": "联创股份",
-      "leader_change_pct": 19.11
+      "name": "开发区",
+      "stock_count": 10,
+      "change_pct": 4.84,
+      "volume": 254137479,
+      "amount": 6042761603,
+      "leader_name": "张江高科",
+      "leader_change_pct": 10.01
     },
     {
-      "name": "纺织机械",
-      "stock_count": 8,
-      "change_pct": 1.85,
-      "volume": 152694096,
-      "amount": 1055504775,
-      "leader_name": "中毅达",
-      "leader_change_pct": 6.96
-    },
-    {
-      "name": "摩托车",
-      "stock_count": 6,
-      "change_pct": 1.63,
-      "volume": 76495007,
-      "amount": 783984709,
-      "leader_name": "钱江摩托",
-      "leader_change_pct": 7.54
-    },
-    {
-      "name": "农药化肥",
-      "stock_count": 46,
-      "change_pct": 1.24,
-      "volume": 1457259947,
-      "amount": 8751205228,
-      "leader_name": "雅本化学",
-      "leader_change_pct": 11.28
-    },
-    {
-      "name": "电子信息",
-      "stock_count": 247,
-      "change_pct": 1.2,
-      "volume": 11450110972,
-      "amount": 174521702100,
-      "leader_name": "飞天诚信",
-      "leader_change_pct": 10.37
-    },
-    {
-      "name": "物资外贸",
-      "stock_count": 21,
-      "change_pct": 1.2,
-      "volume": 306679568,
-      "amount": 1922827115,
-      "leader_name": "中化国际",
-      "leader_change_pct": 9.92
-    },
-    {
-      "name": "服装鞋类",
-      "stock_count": 49,
-      "change_pct": 1.16,
-      "volume": 1030558395,
-      "amount": 5964757475,
-      "leader_name": "*ST棒杰",
-      "leader_change_pct": 10.03
-    },
-    {
-      "name": "环保行业",
-      "stock_count": 27,
-      "change_pct": 0.95,
-      "volume": 620262876,
-      "amount": 2950442566,
-      "leader_name": "凯美特气",
-      "leader_change_pct": 10.04
-    },
-    {
-      "name": "房地产",
-      "stock_count": 123,
-      "change_pct": 0.93,
-      "volume": 3603779532,
-      "amount": 15797175500,
-      "leader_name": "亚太实业",
-      "leader_change_pct": 10.07
-    },
-    {
-      "name": "化纤行业",
-      "stock_count": 26,
-      "change_pct": 0.87,
-      "volume": 755900549,
-      "amount": 6397944691,
-      "leader_name": "神马股份",
-      "leader_change_pct": 9.91
-    },
-    {
-      "name": "纺织行业",
-      "stock_count": 42,
-      "change_pct": 0.86,
-      "volume": 942573059,
-      "amount": 9806968938,
-      "leader_name": "常山北明",
-      "leader_change_pct": 9.98
-    },
-    {
-      "name": "家具行业",
-      "stock_count": 16,
-      "change_pct": 0.86,
-      "volume": 224020348,
-      "amount": 1726945031,
-      "leader_name": "曲美家居",
-      "leader_change_pct": 5.93
-    },
-    {
-      "name": "钢铁行业",
-      "stock_count": 60,
-      "change_pct": 0.76,
-      "volume": 1567478104,
-      "amount": 6686431590,
-      "leader_name": "ST富煌",
-      "leader_change_pct": 4.13
-    },
-    {
-      "name": "综合行业",
+      "name": "酿酒行业",
       "stock_count": 33,
-      "change_pct": 0.74,
-      "volume": 579288223,
-      "amount": 2647779555,
-      "leader_name": "绿能慧充",
-      "leader_change_pct": 10.1
+      "change_pct": 2.0,
+      "volume": 461732165,
+      "amount": 21433358253,
+      "leader_name": "皇台酒业",
+      "leader_change_pct": 5.54
     },
     {
-      "name": "水泥行业",
-      "stock_count": 26,
-      "change_pct": 0.66,
-      "volume": 313590461,
-      "amount": 1934237281,
-      "leader_name": "新力金融",
-      "leader_change_pct": 6.39
+      "name": "陶瓷行业",
+      "stock_count": 8,
+      "change_pct": 0.19,
+      "volume": 70142875,
+      "amount": 1573345972,
+      "leader_name": "开尔新材",
+      "leader_change_pct": 2.93
     },
     {
-      "name": "发电设备",
-      "stock_count": 65,
-      "change_pct": 0.65,
-      "volume": 1373014966,
-      "amount": 14030518346,
-      "leader_name": "天融信",
-      "leader_change_pct": 5.62
+      "name": "家电行业",
+      "stock_count": 37,
+      "change_pct": -0.06,
+      "volume": 2460095262,
+      "amount": 26088143251,
+      "leader_name": "长虹美菱",
+      "leader_change_pct": 10.09
     },
     {
-      "name": "有色金属",
-      "stock_count": 72,
-      "change_pct": 0.65,
-      "volume": 2381668632,
-      "amount": 42838223198,
-      "leader_name": "盛达资源",
-      "leader_change_pct": 5.61
-    },
-    {
-      "name": "供水供气",
-      "stock_count": 25,
-      "change_pct": 0.55,
-      "volume": 246932541,
-      "amount": 1675974280,
-      "leader_name": "联美控股",
-      "leader_change_pct": 2.87
-    },
-    {
-      "name": "造纸行业",
-      "stock_count": 24,
-      "change_pct": 0.55,
-      "volume": 1181479980,
-      "amount": 6606307073,
-      "leader_name": "ST晨鸣",
-      "leader_change_pct": 10.26
+      "name": "公路桥梁",
+      "stock_count": 20,
+      "change_pct": -0.16,
+      "volume": 440800944,
+      "amount": 2047843642,
+      "leader_name": "山东高速",
+      "leader_change_pct": 1.98
     },
     {
       "name": "船舶制造",
       "stock_count": 8,
-      "change_pct": 0.5,
-      "volume": 135258284,
-      "amount": 2178413300,
-      "leader_name": "中船科技",
-      "leader_change_pct": 1.65
+      "change_pct": -0.52,
+      "volume": 196488979,
+      "amount": 3600146264,
+      "leader_name": "ST亚光",
+      "leader_change_pct": 1.63
     },
     {
-      "name": "印刷包装",
-      "stock_count": 20,
-      "change_pct": 0.48,
-      "volume": 541582028,
-      "amount": 4073736464,
-      "leader_name": "陕西金叶",
-      "leader_change_pct": 2.38
+      "name": "金融行业",
+      "stock_count": 51,
+      "change_pct": -0.59,
+      "volume": 4362677325,
+      "amount": 47169143502,
+      "leader_name": "中信银行",
+      "leader_change_pct": 3.68
     },
     {
-      "name": "建筑建材",
-      "stock_count": 91,
-      "change_pct": 0.47,
-      "volume": 2336049711,
-      "amount": 10220841870,
-      "leader_name": "ST棕榈",
-      "leader_change_pct": 6.31
-    },
-    {
-      "name": "飞机制造",
-      "stock_count": 14,
-      "change_pct": 0.33,
-      "volume": 317514257,
-      "amount": 6744799441,
-      "leader_name": "航天动力",
-      "leader_change_pct": 4.35
+      "name": "农林牧渔",
+      "stock_count": 64,
+      "change_pct": -0.77,
+      "volume": 3344444669,
+      "amount": 20457710161,
+      "leader_name": "东方海洋",
+      "leader_change_pct": 10.09
     },
     {
       "name": "食品行业",
       "stock_count": 58,
-      "change_pct": 0.32,
-      "volume": 1252674500,
-      "amount": 11580252739,
-      "leader_name": "国投电子",
-      "leader_change_pct": 4.07
+      "change_pct": -1.35,
+      "volume": 1410085875,
+      "amount": 13615682688,
+      "leader_name": "保龄宝",
+      "leader_change_pct": 3.98
     },
     {
-      "name": "交通运输",
-      "stock_count": 87,
-      "change_pct": 0.3,
-      "volume": 2020418955,
-      "amount": 11129062967,
-      "leader_name": "内蒙一机",
-      "leader_change_pct": 4.13
+      "name": "纺织行业",
+      "stock_count": 42,
+      "change_pct": -1.55,
+      "volume": 1262068875,
+      "amount": 15855375526,
+      "leader_name": "华升股份",
+      "leader_change_pct": 10.0
+    },
+    {
+      "name": "生物制药",
+      "stock_count": 155,
+      "change_pct": -1.55,
+      "volume": 2777199712,
+      "amount": 25766844111,
+      "leader_name": "羚锐制药",
+      "leader_change_pct": 4.37
+    },
+    {
+      "name": "医疗器械",
+      "stock_count": 31,
+      "change_pct": -1.82,
+      "volume": 412552469,
+      "amount": 6193619885,
+      "leader_name": "九安医疗",
+      "leader_change_pct": 3.94
     },
     {
       "name": "煤炭行业",
       "stock_count": 41,
-      "change_pct": 0.24,
-      "volume": 1523144052,
-      "amount": 15932904405,
-      "leader_name": "神州数码",
-      "leader_change_pct": 8.25
+      "change_pct": -2.01,
+      "volume": 1817915547,
+      "amount": 18074794911,
+      "leader_name": "青海春天",
+      "leader_change_pct": 6.47
+    },
+    {
+      "name": "交通运输",
+      "stock_count": 87,
+      "change_pct": -2.18,
+      "volume": 2516670017,
+      "amount": 14838221762,
+      "leader_name": "*ST瑞茂",
+      "leader_change_pct": 9.88
+    },
+    {
+      "name": "电力行业",
+      "stock_count": 62,
+      "change_pct": -2.22,
+      "volume": 1873613714,
+      "amount": 15799296797,
+      "leader_name": "电投产融",
+      "leader_change_pct": 1.38
+    },
+    {
+      "name": "供水供气",
+      "stock_count": 25,
+      "change_pct": -2.23,
+      "volume": 304112995,
+      "amount": 1922497084,
+      "leader_name": "瀚蓝环境",
+      "leader_change_pct": 1.24
+    },
+    {
+      "name": "飞机制造",
+      "stock_count": 14,
+      "change_pct": -2.4,
+      "volume": 329459159,
+      "amount": 6522264791,
+      "leader_name": "威海广泰",
+      "leader_change_pct": 4.54
+    },
+    {
+      "name": "商业百货",
+      "stock_count": 93,
+      "change_pct": -2.52,
+      "volume": 3631349739,
+      "amount": 22010673087,
+      "leader_name": "合百集团",
+      "leader_change_pct": 9.96
+    },
+    {
+      "name": "服装鞋类",
+      "stock_count": 49,
+      "change_pct": -2.62,
+      "volume": 1204559385,
+      "amount": 6987762628,
+      "leader_name": "联创电子",
+      "leader_change_pct": 3.56
+    },
+    {
+      "name": "摩托车",
+      "stock_count": 6,
+      "change_pct": -2.63,
+      "volume": 93033708,
+      "amount": 977897936,
+      "leader_name": "隆鑫通用",
+      "leader_change_pct": 0.31
+    },
+    {
+      "name": "酒店旅游",
+      "stock_count": 35,
+      "change_pct": -2.67,
+      "volume": 541281238,
+      "amount": 4772260247,
+      "leader_name": "北京文化",
+      "leader_change_pct": 3.69
+    },
+    {
+      "name": "钢铁行业",
+      "stock_count": 60,
+      "change_pct": -2.85,
+      "volume": 1857753307,
+      "amount": 7673252346,
+      "leader_name": "云鼎科技",
+      "leader_change_pct": 4.8
+    },
+    {
+      "name": "发电设备",
+      "stock_count": 65,
+      "change_pct": -2.89,
+      "volume": 1540039125,
+      "amount": 16751408497,
+      "leader_name": "思源电气",
+      "leader_change_pct": 2.12
+    },
+    {
+      "name": "汽车制造",
+      "stock_count": 103,
+      "change_pct": -2.9,
+      "volume": 3328904941,
+      "amount": 39320490293,
+      "leader_name": "北特科技",
+      "leader_change_pct": 4.03
+    },
+    {
+      "name": "仪器仪表",
+      "stock_count": 48,
+      "change_pct": -3.21,
+      "volume": 1456783645,
+      "amount": 23773512219,
+      "leader_name": "证通电子",
+      "leader_change_pct": 4.01
     },
     {
       "name": "其它行业",
       "stock_count": 202,
-      "change_pct": 0.22,
-      "volume": 947873367,
-      "amount": 12627684999,
-      "leader_name": "雪峰科技",
+      "change_pct": -3.25,
+      "volume": 1065923292,
+      "amount": 14724932838,
+      "leader_name": "迎驾贡酒",
+      "leader_change_pct": 3.88
+    },
+    {
+      "name": "家具行业",
+      "stock_count": 16,
+      "change_pct": -3.41,
+      "volume": 242713496,
+      "amount": 1869888903,
+      "leader_name": "ST喜临门",
+      "leader_change_pct": 1.84
+    },
+    {
+      "name": "建筑建材",
+      "stock_count": 91,
+      "change_pct": -3.42,
+      "volume": 2682124393,
+      "amount": 11736060069,
+      "leader_name": "垒知集团",
+      "leader_change_pct": 3.22
+    },
+    {
+      "name": "水泥行业",
+      "stock_count": 26,
+      "change_pct": -3.43,
+      "volume": 387961566,
+      "amount": 2230251648,
+      "leader_name": "ST金顶",
+      "leader_change_pct": -0.18
+    },
+    {
+      "name": "农药化肥",
+      "stock_count": 46,
+      "change_pct": -3.62,
+      "volume": 1552786855,
+      "amount": 9714656626,
+      "leader_name": "新奥股份",
+      "leader_change_pct": 0.94
+    },
+    {
+      "name": "电子信息",
+      "stock_count": 247,
+      "change_pct": -3.65,
+      "volume": 12714388624,
+      "amount": 204631365220,
+      "leader_name": "创意信息",
+      "leader_change_pct": 20.0
+    },
+    {
+      "name": "物资外贸",
+      "stock_count": 21,
+      "change_pct": -3.68,
+      "volume": 642837651,
+      "amount": 3451771094,
+      "leader_name": "浙江东方",
+      "leader_change_pct": 10.05
+    },
+    {
+      "name": "印刷包装",
+      "stock_count": 20,
+      "change_pct": -3.69,
+      "volume": 596643278,
+      "amount": 4538973423,
+      "leader_name": "紫江企业",
+      "leader_change_pct": -0.96
+    },
+    {
+      "name": "电子器件",
+      "stock_count": 152,
+      "change_pct": -3.87,
+      "volume": 7912606952,
+      "amount": 139892841783,
+      "leader_name": "上海贝岭",
+      "leader_change_pct": 10.02
+    },
+    {
+      "name": "房地产",
+      "stock_count": 123,
+      "change_pct": -3.87,
+      "volume": 4094433451,
+      "amount": 19931791689,
+      "leader_name": "*ST九鼎",
+      "leader_change_pct": 5.7
+    },
+    {
+      "name": "造纸行业",
+      "stock_count": 24,
+      "change_pct": -3.91,
+      "volume": 1218206872,
+      "amount": 6481763095,
+      "leader_name": "美利云",
+      "leader_change_pct": 0.33
+    },
+    {
+      "name": "电器行业",
+      "stock_count": 58,
+      "change_pct": -3.95,
+      "volume": 1308117343,
+      "amount": 16899030907,
+      "leader_name": "中电鑫龙",
+      "leader_change_pct": 10.0
+    },
+    {
+      "name": "综合行业",
+      "stock_count": 33,
+      "change_pct": -3.98,
+      "volume": 675703911,
+      "amount": 3064643986,
+      "leader_name": "ST三木",
+      "leader_change_pct": 2.7
+    },
+    {
+      "name": "传媒娱乐",
+      "stock_count": 40,
+      "change_pct": -4.22,
+      "volume": 1386021658,
+      "amount": 9971721036,
+      "leader_name": "凤凰传媒",
+      "leader_change_pct": 0.33
+    },
+    {
+      "name": "环保行业",
+      "stock_count": 27,
+      "change_pct": -4.22,
+      "volume": 790632260,
+      "amount": 3503714867,
+      "leader_name": "节能铁汉",
+      "leader_change_pct": 1.6
+    },
+    {
+      "name": "石油行业",
+      "stock_count": 24,
+      "change_pct": -4.27,
+      "volume": 921705134,
+      "amount": 4944497233,
+      "leader_name": "ST洲际",
+      "leader_change_pct": 0.53
+    },
+    {
+      "name": "机械行业",
+      "stock_count": 211,
+      "change_pct": -4.46,
+      "volume": 6545220812,
+      "amount": 86265248515,
+      "leader_name": "兰石重装",
+      "leader_change_pct": 10.04
+    },
+    {
+      "name": "塑料制品",
+      "stock_count": 33,
+      "change_pct": -4.57,
+      "volume": 804909506,
+      "amount": 5855325527,
+      "leader_name": "普利特",
+      "leader_change_pct": 1.56
+    },
+    {
+      "name": "化纤行业",
+      "stock_count": 26,
+      "change_pct": -4.91,
+      "volume": 844373646,
+      "amount": 7356747515,
+      "leader_name": "华峰化学",
+      "leader_change_pct": -0.44
+    },
+    {
+      "name": "纺织机械",
+      "stock_count": 8,
+      "change_pct": -5.02,
+      "volume": 153459908,
+      "amount": 957029413,
+      "leader_name": "ST标准",
+      "leader_change_pct": -1.54
+    },
+    {
+      "name": "有色金属",
+      "stock_count": 72,
+      "change_pct": -5.23,
+      "volume": 3089311438,
+      "amount": 48451413922,
+      "leader_name": "闽发铝业",
+      "leader_change_pct": 2.48
+    },
+    {
+      "name": "次新股",
+      "stock_count": 155,
+      "change_pct": -5.33,
+      "volume": 1158372419,
+      "amount": 66831266492,
+      "leader_name": "C傲拓",
+      "leader_change_pct": 3.86
+    },
+    {
+      "name": "化工行业",
+      "stock_count": 150,
+      "change_pct": -5.59,
+      "volume": 4935533593,
+      "amount": 60152557010,
+      "leader_name": "江南化工",
       "leader_change_pct": 10.03
     },
     {
       "name": "玻璃行业",
       "stock_count": 19,
-      "change_pct": 0.19,
-      "volume": 426793989,
-      "amount": 7279173728,
-      "leader_name": "光电股份",
-      "leader_change_pct": 4.29
-    },
-    {
-      "name": "酒店旅游",
-      "stock_count": 35,
-      "change_pct": 0.18,
-      "volume": 460957389,
-      "amount": 3866069925,
-      "leader_name": "北京文化",
-      "leader_change_pct": 3.53
-    },
-    {
-      "name": "仪器仪表",
-      "stock_count": 48,
-      "change_pct": 0.18,
-      "volume": 1412476052,
-      "amount": 23895980863,
-      "leader_name": "紫竹高科",
-      "leader_change_pct": 10.0
-    },
-    {
-      "name": "电力行业",
-      "stock_count": 62,
-      "change_pct": 0.15,
-      "volume": 1505453014,
-      "amount": 12714541851,
-      "leader_name": "新能泰山",
-      "leader_change_pct": 3.01
-    },
-    {
-      "name": "塑料制品",
-      "stock_count": 33,
-      "change_pct": 0.08,
-      "volume": 716983829,
-      "amount": 5255411307,
-      "leader_name": "国机通用",
-      "leader_change_pct": 3.5
-    },
-    {
-      "name": "电器行业",
-      "stock_count": 58,
-      "change_pct": 0.05,
-      "volume": 1051148681,
-      "amount": 13045588153,
-      "leader_name": "金自天正",
-      "leader_change_pct": 10.03
-    },
-    {
-      "name": "酿酒行业",
-      "stock_count": 33,
-      "change_pct": 0.04,
-      "volume": 282989891,
-      "amount": 11595793080,
-      "leader_name": "ST通葡",
-      "leader_change_pct": 5.34
-    },
-    {
-      "name": "生物制药",
-      "stock_count": 155,
-      "change_pct": 0.03,
-      "volume": 2523827775,
-      "amount": 23031837495,
-      "leader_name": "北大医药",
-      "leader_change_pct": 10.09
-    },
-    {
-      "name": "机械行业",
-      "stock_count": 211,
-      "change_pct": -0.02,
-      "volume": 5236087063,
-      "amount": 65766223600,
-      "leader_name": "ST云动",
-      "leader_change_pct": 10.13
-    },
-    {
-      "name": "汽车制造",
-      "stock_count": 103,
-      "change_pct": -0.14,
-      "volume": 2870999309,
-      "amount": 29697781831,
-      "leader_name": "建设工业",
-      "leader_change_pct": 9.98
-    },
-    {
-      "name": "农林牧渔",
-      "stock_count": 64,
-      "change_pct": -0.15,
-      "volume": 2918360932,
-      "amount": 16842074682,
-      "leader_name": "獐子岛",
-      "leader_change_pct": 10.0
-    },
-    {
-      "name": "金融行业",
-      "stock_count": 51,
-      "change_pct": -0.19,
-      "volume": 2920705425,
-      "amount": 29911721528,
-      "leader_name": "香溢融通",
-      "leader_change_pct": 2.19
-    },
-    {
-      "name": "医疗器械",
-      "stock_count": 31,
-      "change_pct": -0.37,
-      "volume": 302373721,
-      "amount": 3688184622,
-      "leader_name": "迦南科技",
-      "leader_change_pct": 2.83
-    },
-    {
-      "name": "次新股",
-      "stock_count": 155,
-      "change_pct": -0.73,
-      "volume": 806288997,
-      "amount": 49018080381,
-      "leader_name": "频准激光",
-      "leader_change_pct": 14.71
-    },
-    {
-      "name": "商业百货",
-      "stock_count": 93,
-      "change_pct": -0.75,
-      "volume": 3426607945,
-      "amount": 21280459051,
-      "leader_name": "供销大集",
-      "leader_change_pct": 10.08
-    },
-    {
-      "name": "电子器件",
-      "stock_count": 152,
-      "change_pct": -0.77,
-      "volume": 6093315392,
-      "amount": 114108499902,
-      "leader_name": "华映科技",
-      "leader_change_pct": 10.06
-    },
-    {
-      "name": "传媒娱乐",
-      "stock_count": 40,
-      "change_pct": -0.86,
-      "volume": 1261358367,
-      "amount": 9841946208,
-      "leader_name": "广电网络",
-      "leader_change_pct": 2.22
-    },
-    {
-      "name": "公路桥梁",
-      "stock_count": 20,
-      "change_pct": -0.91,
-      "volume": 406133749,
-      "amount": 1909250261,
-      "leader_name": "湖南投资",
-      "leader_change_pct": 1.81
-    },
-    {
-      "name": "石油行业",
-      "stock_count": 24,
-      "change_pct": -0.96,
-      "volume": 713083087,
-      "amount": 4233248028,
-      "leader_name": "华锦股份",
-      "leader_change_pct": 4.3
-    },
-    {
-      "name": "家电行业",
-      "stock_count": 37,
-      "change_pct": -1.07,
-      "volume": 2222363306,
-      "amount": 21748383744,
-      "leader_name": "星光股份",
-      "leader_change_pct": 9.86
-    },
-    {
-      "name": "开发区",
-      "stock_count": 10,
-      "change_pct": -1.85,
-      "volume": 202877796,
-      "amount": 5041870780,
-      "leader_name": "张江高科",
-      "leader_change_pct": 7.86
-    },
-    {
-      "name": "陶瓷行业",
-      "stock_count": 8,
-      "change_pct": -3.02,
-      "volume": 48099448,
-      "amount": 1482758432,
-      "leader_name": "开尔新材",
-      "leader_change_pct": 2.38
+      "change_pct": -5.74,
+      "volume": 553260162,
+      "amount": 9594229870,
+      "leader_name": "山东药玻",
+      "leader_change_pct": -1.98
     }
   ],
   "fund_flow": []
