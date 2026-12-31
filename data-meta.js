@@ -1,6 +1,6 @@
 const FUND_DATA_META = {
   "metadata": {
-    "updated_at": "2026-12-30 17:51:20",
-    "trading_date": "2026-12-30"
+    "updated_at": "2026-12-31 16:38:02",
+    "trading_date": "2026-12-31"
   }
 };
