@@ -48,7 +48,7 @@ const FUND_DATA_TOP = {
       "year_1": -38.6,
       "ytd": -38.6,
       "since_inception": 8.5,
-      "fee": "0.15%",
+      "fee": "0.05%",
       "type": "混合型"
     },
     {
@@ -116,24 +116,7 @@ const FUND_DATA_TOP = {
       "year_1": -23.55,
       "ytd": -23.55,
       "since_inception": -10.9,
-      "fee": "0.15%",
-      "type": "混合型"
-    },
-    {
-      "code": "005311",
-      "name": "万家经济新动能混合A",
-      "date": "2026-12-31",
-      "nav": 2.4329,
-      "acc_nav": 2.4329,
-      "daily_return": 9.51,
-      "week_1": 9.77,
-      "month_1": 12.09,
-      "month_3": 8.11,
-      "month_6": 2.91,
-      "year_1": 21.64,
-      "ytd": 21.64,
-      "since_inception": 143.29,
-      "fee": "0.15%",
+      "fee": "0.08%",
       "type": "混合型"
     },
     {
@@ -154,6 +137,23 @@ const FUND_DATA_TOP = {
       "type": "混合型"
     },
     {
+      "code": "005311",
+      "name": "万家经济新动能混合A",
+      "date": "2026-12-31",
+      "nav": 2.4329,
+      "acc_nav": 2.4329,
+      "daily_return": 9.51,
+      "week_1": 9.77,
+      "month_1": 12.09,
+      "month_3": 8.11,
+      "month_6": 2.91,
+      "year_1": 21.64,
+      "ytd": 21.64,
+      "since_inception": 143.29,
+      "fee": "0.15%",
+      "type": "混合型"
+    },
+    {
       "code": "020593",
       "name": "华夏软件龙头混合发起式A",
       "date": "2026-12-31",
@@ -167,7 +167,7 @@ const FUND_DATA_TOP = {
       "year_1": -9.51,
       "ytd": -9.51,
       "since_inception": 59.17,
-      "fee": "0.15%",
+      "fee": "0.08%",
       "type": "混合型"
     },
     {
@@ -184,23 +184,6 @@ const FUND_DATA_TOP = {
       "year_1": -10.06,
       "ytd": -10.06,
       "since_inception": 56.21,
-      "fee": "0.00%",
-      "type": "混合型"
-    },
-    {
-      "code": "028774",
-      "name": "东财资源智选混合发起式C",
-      "date": "2026-12-31",
-      "nav": 0.9511,
-      "acc_nav": 0.9511,
-      "daily_return": 9.3,
-      "week_1": 7.11,
-      "month_1": 4.15,
-      "month_3": null,
-      "month_6": null,
-      "year_1": null,
-      "ytd": null,
-      "since_inception": -4.89,
       "fee": "0.00%",
       "type": "混合型"
     },
@@ -222,20 +205,20 @@ const FUND_DATA_TOP = {
       "type": "混合型"
     },
     {
-      "code": "000757",
-      "name": "华富智慧城市灵活配置混合A",
+      "code": "028774",
+      "name": "东财资源智选混合发起式C",
       "date": "2026-12-31",
-      "nav": 0.9583,
-      "acc_nav": 1.1583,
-      "daily_return": 8.74,
-      "week_1": 7.42,
-      "month_1": 10.12,
-      "month_3": 10.16,
-      "month_6": 2.58,
-      "year_1": -7.5,
-      "ytd": -7.5,
-      "since_inception": 6.25,
-      "fee": "0.15%",
+      "nav": 0.9511,
+      "acc_nav": 0.9511,
+      "daily_return": 9.3,
+      "week_1": 7.11,
+      "month_1": 4.15,
+      "month_3": null,
+      "month_6": null,
+      "year_1": null,
+      "ytd": null,
+      "since_inception": -4.89,
+      "fee": "0.00%",
       "type": "混合型"
     },
     {
@@ -252,6 +235,40 @@ const FUND_DATA_TOP = {
       "year_1": -7.86,
       "ytd": -7.86,
       "since_inception": 7.89,
+      "fee": "0.00%",
+      "type": "混合型"
+    },
+    {
+      "code": "000757",
+      "name": "华富智慧城市灵活配置混合A",
+      "date": "2026-12-31",
+      "nav": 0.9583,
+      "acc_nav": 1.1583,
+      "daily_return": 8.74,
+      "week_1": 7.42,
+      "month_1": 10.12,
+      "month_3": 10.16,
+      "month_6": 2.58,
+      "year_1": -7.5,
+      "ytd": -7.5,
+      "since_inception": 6.25,
+      "fee": "0.05%",
+      "type": "混合型"
+    },
+    {
+      "code": "027264",
+      "name": "宝盈数字经济混合发起式C",
+      "date": "2026-12-31",
+      "nav": 0.663,
+      "acc_nav": 0.663,
+      "daily_return": 8.65,
+      "week_1": 9.97,
+      "month_1": 7.91,
+      "month_3": -5.58,
+      "month_6": -37.56,
+      "year_1": null,
+      "ytd": null,
+      "since_inception": -33.7,
       "fee": "0.00%",
       "type": "混合型"
     },
@@ -273,23 +290,6 @@ const FUND_DATA_TOP = {
       "type": "混合型"
     },
     {
-      "code": "027264",
-      "name": "宝盈数字经济混合发起式C",
-      "date": "2026-12-31",
-      "nav": 0.663,
-      "acc_nav": 0.663,
-      "daily_return": 8.65,
-      "week_1": 9.97,
-      "month_1": 7.91,
-      "month_3": -5.58,
-      "month_6": -37.56,
-      "year_1": null,
-      "ytd": null,
-      "since_inception": -33.7,
-      "fee": "0.00%",
-      "type": "混合型"
-    },
-    {
       "code": "025216",
       "name": "永赢资源慧选混合发起A",
       "date": "2026-12-31",
@@ -303,7 +303,7 @@ const FUND_DATA_TOP = {
       "year_1": -32.0,
       "ytd": -32.0,
       "since_inception": -12.32,
-      "fee": "0.15%",
+      "fee": "0.08%",
       "type": "混合型"
     },
     {
@@ -490,7 +490,41 @@ const FUND_DATA_TOP = {
       "year_1": -51.2,
       "ytd": -51.2,
       "since_inception": -57.43,
+      "fee": "0.08%",
+      "type": "混合型"
+    },
+    {
+      "code": "004634",
+      "name": "前海联合泳涛混合A",
+      "date": "2026-12-31",
+      "nav": 0.6161,
+      "acc_nav": 0.6161,
+      "daily_return": 7.48,
+      "week_1": 5.88,
+      "month_1": -4.78,
+      "month_3": -18.75,
+      "month_6": -49.86,
+      "year_1": -47.17,
+      "ytd": -47.17,
+      "since_inception": -38.39,
       "fee": "0.15%",
+      "type": "混合型"
+    },
+    {
+      "code": "007041",
+      "name": "前海联合泳涛混合C",
+      "date": "2026-12-31",
+      "nav": 0.601,
+      "acc_nav": 0.601,
+      "daily_return": 7.47,
+      "week_1": 5.87,
+      "month_1": -4.81,
+      "month_3": -18.84,
+      "month_6": -49.96,
+      "year_1": -47.38,
+      "ytd": -47.38,
+      "since_inception": -43.24,
+      "fee": "0.00%",
       "type": "混合型"
     },
     {
@@ -545,23 +579,6 @@ const FUND_DATA_TOP = {
       "type": "指数型"
     },
     {
-      "code": "008180",
-      "name": "同泰慧利混合A",
-      "date": "2026-12-31",
-      "nav": 0.5736,
-      "acc_nav": 0.7466,
-      "daily_return": 7.3,
-      "week_1": 1.02,
-      "month_1": -8.34,
-      "month_3": -27.71,
-      "month_6": -54.6,
-      "year_1": -56.76,
-      "ytd": -56.76,
-      "since_inception": -33.06,
-      "fee": "0.15%",
-      "type": "混合型"
-    },
-    {
       "code": "018134",
       "name": "富国中证大数据产业ETF发起式联接A",
       "date": "2026-12-31",
@@ -579,21 +596,21 @@ const FUND_DATA_TOP = {
       "type": "指数型"
     },
     {
-      "code": "018048",
-      "name": "申万菱信数字产业股票型发起式A",
+      "code": "008180",
+      "name": "同泰慧利混合A",
       "date": "2026-12-31",
-      "nav": 1.0739,
-      "acc_nav": 1.0739,
-      "daily_return": 7.25,
-      "week_1": 4.22,
-      "month_1": 7.67,
-      "month_3": 1.6,
-      "month_6": -14.51,
-      "year_1": -11.06,
-      "ytd": -11.06,
-      "since_inception": 7.39,
-      "fee": "0.15%",
-      "type": "股票型"
+      "nav": 0.5736,
+      "acc_nav": 0.7466,
+      "daily_return": 7.3,
+      "week_1": 1.02,
+      "month_1": -8.34,
+      "month_3": -27.71,
+      "month_6": -54.6,
+      "year_1": -56.76,
+      "ytd": -56.76,
+      "since_inception": -33.06,
+      "fee": "0.08%",
+      "type": "混合型"
     },
     {
       "code": "018049",
@@ -610,6 +627,23 @@ const FUND_DATA_TOP = {
       "ytd": -11.41,
       "since_inception": 5.82,
       "fee": "0.00%",
+      "type": "股票型"
+    },
+    {
+      "code": "018048",
+      "name": "申万菱信数字产业股票型发起式A",
+      "date": "2026-12-31",
+      "nav": 1.0739,
+      "acc_nav": 1.0739,
+      "daily_return": 7.25,
+      "week_1": 4.22,
+      "month_1": 7.67,
+      "month_3": 1.6,
+      "month_6": -14.51,
+      "year_1": -11.06,
+      "ytd": -11.06,
+      "since_inception": 7.39,
+      "fee": "0.08%",
       "type": "股票型"
     },
     {
@@ -630,23 +664,6 @@ const FUND_DATA_TOP = {
       "type": "指数型"
     },
     {
-      "code": "020335",
-      "name": "华夏中证大数据产业ETF发起式联接A",
-      "date": "2026-12-31",
-      "nav": 1.3143,
-      "acc_nav": 1.3143,
-      "daily_return": 7.24,
-      "week_1": 7.69,
-      "month_1": 8.93,
-      "month_3": 0.71,
-      "month_6": -8.08,
-      "year_1": -10.93,
-      "ytd": -10.93,
-      "since_inception": 31.43,
-      "fee": "0.12%",
-      "type": "指数型"
-    },
-    {
       "code": "020336",
       "name": "华夏中证大数据产业ETF发起式联接C",
       "date": "2026-12-31",
@@ -664,21 +681,21 @@ const FUND_DATA_TOP = {
       "type": "指数型"
     },
     {
-      "code": "019395",
-      "name": "浦银策略优选混合C",
+      "code": "020335",
+      "name": "华夏中证大数据产业ETF发起式联接A",
       "date": "2026-12-31",
-      "nav": 0.6298,
-      "acc_nav": 0.6298,
-      "daily_return": 7.15,
-      "week_1": 8.51,
-      "month_1": 8.68,
-      "month_3": 0.22,
-      "month_6": -2.13,
-      "year_1": -32.71,
-      "ytd": -32.71,
-      "since_inception": -37.02,
-      "fee": "0.00%",
-      "type": "混合型"
+      "nav": 1.3143,
+      "acc_nav": 1.3143,
+      "daily_return": 7.24,
+      "week_1": 7.69,
+      "month_1": 8.93,
+      "month_3": 0.71,
+      "month_6": -8.08,
+      "year_1": -10.93,
+      "ytd": -10.93,
+      "since_inception": 31.43,
+      "fee": "0.03%",
+      "type": "指数型"
     },
     {
       "code": "019394",
@@ -694,7 +711,24 @@ const FUND_DATA_TOP = {
       "year_1": -32.44,
       "ytd": -32.44,
       "since_inception": -36.28,
-      "fee": "0.15%",
+      "fee": "0.08%",
+      "type": "混合型"
+    },
+    {
+      "code": "019395",
+      "name": "浦银策略优选混合C",
+      "date": "2026-12-31",
+      "nav": 0.6298,
+      "acc_nav": 0.6298,
+      "daily_return": 7.15,
+      "week_1": 8.51,
+      "month_1": 8.68,
+      "month_3": 0.22,
+      "month_6": -2.13,
+      "year_1": -32.71,
+      "ytd": -32.71,
+      "since_inception": -37.02,
+      "fee": "0.00%",
       "type": "混合型"
     },
     {
@@ -779,7 +813,7 @@ const FUND_DATA_TOP = {
       "year_1": -5.04,
       "ytd": -5.04,
       "since_inception": 37.2,
-      "fee": "0.10%",
+      "fee": "0.03%",
       "type": "指数型"
     },
     {
@@ -800,23 +834,6 @@ const FUND_DATA_TOP = {
       "type": "指数型"
     },
     {
-      "code": "022384",
-      "name": "华夏中证信息技术应用创新产业ETF发起式联接A",
-      "date": "2026-12-31",
-      "nav": 1.0267,
-      "acc_nav": 1.0267,
-      "daily_return": 7.03,
-      "week_1": 10.14,
-      "month_1": 13.23,
-      "month_3": 4.12,
-      "month_6": -13.55,
-      "year_1": -4.09,
-      "ytd": -4.09,
-      "since_inception": 2.67,
-      "fee": "0.12%",
-      "type": "指数型"
-    },
-    {
       "code": "022385",
       "name": "华夏中证信息技术应用创新产业ETF发起式联接C",
       "date": "2026-12-31",
@@ -832,23 +849,6 @@ const FUND_DATA_TOP = {
       "since_inception": 2.03,
       "fee": "0.00%",
       "type": "指数型"
-    },
-    {
-      "code": "008120",
-      "name": "万家自主创新混合A",
-      "date": "2026-12-31",
-      "nav": 1.3402,
-      "acc_nav": 1.3402,
-      "daily_return": 7.01,
-      "week_1": 6.93,
-      "month_1": 3.84,
-      "month_3": -0.5,
-      "month_6": -11.16,
-      "year_1": 12.39,
-      "ytd": 12.39,
-      "since_inception": 34.02,
-      "fee": "0.15%",
-      "type": "混合型"
     }
   ]
 };

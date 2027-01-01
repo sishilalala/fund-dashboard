@@ -1,18 +1,6 @@
 const FUND_DATA_CAT1 = {
   "股票型": [
     {
-      "code": "018048",
-      "name": "申万菱信数字产业股票型发起式A",
-      "daily_return": 7.25,
-      "week_1": 4.22,
-      "month_1": 7.67,
-      "month_3": 1.6,
-      "month_6": -14.51,
-      "year_1": -11.06,
-      "ytd": -11.06,
-      "fee": "0.15%"
-    },
-    {
       "code": "018049",
       "name": "申万菱信数字产业股票型发起式C",
       "daily_return": 7.25,
@@ -23,6 +11,18 @@ const FUND_DATA_CAT1 = {
       "year_1": -11.41,
       "ytd": -11.41,
       "fee": "0.00%"
+    },
+    {
+      "code": "018048",
+      "name": "申万菱信数字产业股票型发起式A",
+      "daily_return": 7.25,
+      "week_1": 4.22,
+      "month_1": 7.67,
+      "month_3": 1.6,
+      "month_6": -14.51,
+      "year_1": -11.06,
+      "ytd": -11.06,
+      "fee": "0.08%"
     },
     {
       "code": "000513",
@@ -58,7 +58,7 @@ const FUND_DATA_CAT1 = {
       "month_6": -47.67,
       "year_1": -17.23,
       "ytd": -17.23,
-      "fee": "0.15%"
+      "fee": "0.08%"
     },
     {
       "code": "008935",
@@ -94,7 +94,7 @@ const FUND_DATA_CAT1 = {
       "month_6": -17.45,
       "year_1": -17.76,
       "ytd": -17.76,
-      "fee": "0.15%"
+      "fee": "0.08%"
     },
     {
       "code": "016074",
@@ -118,7 +118,7 @@ const FUND_DATA_CAT1 = {
       "month_6": -16.64,
       "year_1": -30.36,
       "ytd": -30.36,
-      "fee": "0.15%"
+      "fee": "0.08%"
     },
     {
       "code": "015171",
@@ -142,7 +142,7 @@ const FUND_DATA_CAT1 = {
       "month_6": 2.41,
       "year_1": -16.19,
       "ytd": -16.19,
-      "fee": "0.15%"
+      "fee": "0.08%"
     },
     {
       "code": "010322",
@@ -154,19 +154,7 @@ const FUND_DATA_CAT1 = {
       "month_6": -50.47,
       "year_1": -37.67,
       "ytd": -37.67,
-      "fee": "0.15%"
-    },
-    {
-      "code": "015139",
-      "name": "泰康医疗健康股票发起A",
-      "daily_return": 5.12,
-      "week_1": 4.31,
-      "month_1": 14.72,
-      "month_3": -17.32,
-      "month_6": -8.62,
-      "year_1": -11.84,
-      "ytd": -11.84,
-      "fee": "0.15%"
+      "fee": "0.08%"
     },
     {
       "code": "015140",
@@ -181,16 +169,16 @@ const FUND_DATA_CAT1 = {
       "fee": "0.00%"
     },
     {
-      "code": "005763",
-      "name": "中欧电子信息产业沪港深股票C",
-      "daily_return": 4.87,
-      "week_1": 2.32,
-      "month_1": -4.61,
-      "month_3": -16.86,
-      "month_6": -43.17,
-      "year_1": 2.24,
-      "ytd": 2.24,
-      "fee": "0.00%"
+      "code": "015139",
+      "name": "泰康医疗健康股票发起A",
+      "daily_return": 5.12,
+      "week_1": 4.31,
+      "month_1": 14.72,
+      "month_3": -17.32,
+      "month_6": -8.62,
+      "year_1": -11.84,
+      "ytd": -11.84,
+      "fee": "0.08%"
     },
     {
       "code": "004616",
@@ -202,7 +190,19 @@ const FUND_DATA_CAT1 = {
       "month_6": -42.94,
       "year_1": 3.1,
       "ytd": 3.1,
-      "fee": "0.15%"
+      "fee": "0.08%"
+    },
+    {
+      "code": "005763",
+      "name": "中欧电子信息产业沪港深股票C",
+      "daily_return": 4.87,
+      "week_1": 2.32,
+      "month_1": -4.61,
+      "month_3": -16.86,
+      "month_6": -43.17,
+      "year_1": 2.24,
+      "ytd": 2.24,
+      "fee": "0.00%"
     },
     {
       "code": "014863",
@@ -250,7 +250,7 @@ const FUND_DATA_CAT1 = {
       "month_6": 26.03,
       "year_1": 44.38,
       "ytd": 44.38,
-      "fee": "0.15%"
+      "fee": "0.08%"
     },
     {
       "code": "001008",
@@ -262,7 +262,7 @@ const FUND_DATA_CAT1 = {
       "month_6": -17.65,
       "year_1": -7.25,
       "ytd": -7.25,
-      "fee": "0.15%"
+      "fee": "0.08%"
     },
     {
       "code": "011373",
@@ -274,7 +274,7 @@ const FUND_DATA_CAT1 = {
       "month_6": 30.32,
       "year_1": 43.81,
       "ytd": 43.81,
-      "fee": "0.15%"
+      "fee": "0.08%"
     },
     {
       "code": "011374",
@@ -310,7 +310,19 @@ const FUND_DATA_CAT1 = {
       "month_6": 3.95,
       "year_1": 3.85,
       "ytd": 3.85,
-      "fee": "0.15%"
+      "fee": "0.08%"
+    },
+    {
+      "code": "018240",
+      "name": "嘉实制造升级股票发起式A",
+      "daily_return": 4.24,
+      "week_1": -3.27,
+      "month_1": 1.04,
+      "month_3": 12.41,
+      "month_6": -1.84,
+      "year_1": -2.95,
+      "ytd": -2.95,
+      "fee": "0.08%"
     },
     {
       "code": "012211",
@@ -323,18 +335,6 @@ const FUND_DATA_CAT1 = {
       "year_1": -45.49,
       "ytd": -45.49,
       "fee": "0.00%"
-    },
-    {
-      "code": "018240",
-      "name": "嘉实制造升级股票发起式A",
-      "daily_return": 4.24,
-      "week_1": -3.27,
-      "month_1": 1.04,
-      "month_3": 12.41,
-      "month_6": -1.84,
-      "year_1": -2.95,
-      "ytd": -2.95,
-      "fee": "0.15%"
     },
     {
       "code": "018241",
@@ -358,7 +358,7 @@ const FUND_DATA_CAT1 = {
       "month_6": -28.78,
       "year_1": -45.28,
       "ytd": -45.28,
-      "fee": "0.15%"
+      "fee": "0.08%"
     }
   ],
   "混合型": [
@@ -396,7 +396,7 @@ const FUND_DATA_CAT1 = {
       "month_6": -44.07,
       "year_1": -38.6,
       "ytd": -38.6,
-      "fee": "0.15%"
+      "fee": "0.05%"
     },
     {
       "code": "009270",
@@ -444,7 +444,7 @@ const FUND_DATA_CAT1 = {
       "month_6": -56.18,
       "year_1": -23.55,
       "ytd": -23.55,
-      "fee": "0.15%"
+      "fee": "0.08%"
     },
     {
       "code": "005312",
@@ -480,7 +480,7 @@ const FUND_DATA_CAT1 = {
       "month_6": 4.21,
       "year_1": -9.51,
       "ytd": -9.51,
-      "fee": "0.15%"
+      "fee": "0.08%"
     },
     {
       "code": "020594",
@@ -540,19 +540,7 @@ const FUND_DATA_CAT1 = {
       "month_6": 2.58,
       "year_1": -7.5,
       "ytd": -7.5,
-      "fee": "0.15%"
-    },
-    {
-      "code": "027263",
-      "name": "宝盈数字经济混合发起式A",
-      "daily_return": 8.65,
-      "week_1": 9.98,
-      "month_1": 7.94,
-      "month_3": -5.49,
-      "month_6": -37.44,
-      "year_1": null,
-      "ytd": null,
-      "fee": "0.08%"
+      "fee": "0.05%"
     },
     {
       "code": "027264",
@@ -565,6 +553,18 @@ const FUND_DATA_CAT1 = {
       "year_1": null,
       "ytd": null,
       "fee": "0.00%"
+    },
+    {
+      "code": "027263",
+      "name": "宝盈数字经济混合发起式A",
+      "daily_return": 8.65,
+      "week_1": 9.98,
+      "month_1": 7.94,
+      "month_3": -5.49,
+      "month_6": -37.44,
+      "year_1": null,
+      "ytd": null,
+      "fee": "0.08%"
     },
     {
       "code": "025217",
@@ -588,7 +588,7 @@ const FUND_DATA_CAT1 = {
       "month_6": -26.41,
       "year_1": -32.0,
       "ytd": -32.0,
-      "fee": "0.15%"
+      "fee": "0.08%"
     },
     {
       "code": "017735",
@@ -615,18 +615,6 @@ const FUND_DATA_CAT1 = {
       "fee": "0.00%"
     },
     {
-      "code": "028375",
-      "name": "泰信资源睿选混合发起式C",
-      "daily_return": 7.9,
-      "week_1": 6.27,
-      "month_1": 5.3,
-      "month_3": -17.26,
-      "month_6": null,
-      "year_1": null,
-      "ytd": null,
-      "fee": "0.00%"
-    },
-    {
       "code": "028374",
       "name": "泰信资源睿选混合发起式A",
       "daily_return": 7.9,
@@ -637,6 +625,18 @@ const FUND_DATA_CAT1 = {
       "year_1": null,
       "ytd": null,
       "fee": "0.08%"
+    },
+    {
+      "code": "028375",
+      "name": "泰信资源睿选混合发起式C",
+      "daily_return": 7.9,
+      "week_1": 6.27,
+      "month_1": 5.3,
+      "month_3": -17.26,
+      "month_6": null,
+      "year_1": null,
+      "ytd": null,
+      "fee": "0.00%"
     },
     {
       "code": "028745",
@@ -708,22 +708,34 @@ const FUND_DATA_CAT1 = {
       "month_6": -44.72,
       "year_1": -51.2,
       "ytd": -51.2,
-      "fee": "0.15%"
+      "fee": "0.08%"
     },
     {
-      "code": "161903",
-      "name": "万家优选A",
-      "daily_return": 7.35,
-      "week_1": 7.19,
-      "month_1": 7.04,
-      "month_3": 4.32,
-      "month_6": -4.27,
-      "year_1": 28.42,
-      "ytd": 28.42,
+      "code": "004634",
+      "name": "前海联合泳涛混合A",
+      "daily_return": 7.48,
+      "week_1": 5.88,
+      "month_1": -4.78,
+      "month_3": -18.75,
+      "month_6": -49.86,
+      "year_1": -47.17,
+      "ytd": -47.17,
       "fee": "0.15%"
     }
   ],
   "债券型": [
+    {
+      "code": "025400",
+      "name": "南方昌元可转债债券B",
+      "daily_return": 3.14,
+      "week_1": -0.12,
+      "month_1": -7.79,
+      "month_3": -20.08,
+      "month_6": -36.61,
+      "year_1": -20.21,
+      "ytd": -20.21,
+      "fee": "0.03%"
+    },
     {
       "code": "006031",
       "name": "南方昌元可转债债券C",
@@ -737,18 +749,6 @@ const FUND_DATA_CAT1 = {
       "fee": "0.00%"
     },
     {
-      "code": "025400",
-      "name": "南方昌元可转债债券B",
-      "daily_return": 3.14,
-      "week_1": -0.12,
-      "month_1": -7.79,
-      "month_3": -20.08,
-      "month_6": -36.61,
-      "year_1": -20.21,
-      "ytd": -20.21,
-      "fee": "0.09%"
-    },
-    {
       "code": "006030",
       "name": "南方昌元可转债债券A",
       "daily_return": 3.13,
@@ -758,19 +758,7 @@ const FUND_DATA_CAT1 = {
       "month_6": -36.62,
       "year_1": -20.22,
       "ytd": -20.22,
-      "fee": "0.08%"
-    },
-    {
-      "code": "005246",
-      "name": "国泰可转债债券A",
-      "daily_return": 2.76,
-      "week_1": -0.2,
-      "month_1": -2.7,
-      "month_3": -13.39,
-      "month_6": -28.59,
-      "year_1": -7.37,
-      "ytd": -7.37,
-      "fee": "0.08%"
+      "fee": "0.03%"
     },
     {
       "code": "025464",
@@ -785,6 +773,18 @@ const FUND_DATA_CAT1 = {
       "fee": "0.00%"
     },
     {
+      "code": "005246",
+      "name": "国泰可转债债券A",
+      "daily_return": 2.76,
+      "week_1": -0.2,
+      "month_1": -2.7,
+      "month_3": -13.39,
+      "month_6": -28.59,
+      "year_1": -7.37,
+      "ytd": -7.37,
+      "fee": "0.03%"
+    },
+    {
       "code": "690002",
       "name": "民生增强收益债券A",
       "daily_return": 2.66,
@@ -794,19 +794,19 @@ const FUND_DATA_CAT1 = {
       "month_6": -44.67,
       "year_1": -40.61,
       "ytd": -40.61,
-      "fee": "0.08%"
+      "fee": "0.03%"
     },
     {
-      "code": "690202",
-      "name": "民生增强收益债券C",
+      "code": "003382",
+      "name": "民生加银鑫享债券A",
       "daily_return": 2.65,
-      "week_1": -3.29,
-      "month_1": -12.86,
-      "month_3": -30.0,
-      "month_6": -44.79,
-      "year_1": -40.85,
-      "ytd": -40.85,
-      "fee": "0.00%"
+      "week_1": -2.91,
+      "month_1": -9.76,
+      "month_3": -27.04,
+      "month_6": -39.4,
+      "year_1": -34.2,
+      "ytd": -34.2,
+      "fee": "0.08%"
     },
     {
       "code": "003383",
@@ -833,16 +833,16 @@ const FUND_DATA_CAT1 = {
       "fee": "0.00%"
     },
     {
-      "code": "003382",
-      "name": "民生加银鑫享债券A",
+      "code": "690202",
+      "name": "民生增强收益债券C",
       "daily_return": 2.65,
-      "week_1": -2.91,
-      "month_1": -9.76,
-      "month_3": -27.04,
-      "month_6": -39.4,
-      "year_1": -34.2,
-      "ytd": -34.2,
-      "fee": "0.08%"
+      "week_1": -3.29,
+      "month_1": -12.86,
+      "month_3": -30.0,
+      "month_6": -44.79,
+      "year_1": -40.85,
+      "ytd": -40.85,
+      "fee": "0.00%"
     },
     {
       "code": "022568",
@@ -902,7 +902,7 @@ const FUND_DATA_CAT1 = {
       "month_6": -17.03,
       "year_1": -12.12,
       "ytd": -12.12,
-      "fee": "0.08%"
+      "fee": "0.03%"
     },
     {
       "code": "025259",
@@ -914,7 +914,7 @@ const FUND_DATA_CAT1 = {
       "month_6": -21.33,
       "year_1": -14.12,
       "ytd": -14.12,
-      "fee": "0.08%"
+      "fee": "0.03%"
     },
     {
       "code": "240018",
@@ -926,7 +926,7 @@ const FUND_DATA_CAT1 = {
       "month_6": -21.33,
       "year_1": -14.12,
       "ytd": -14.12,
-      "fee": "0.08%"
+      "fee": "0.03%"
     },
     {
       "code": "008817",
@@ -941,18 +941,6 @@ const FUND_DATA_CAT1 = {
       "fee": "0.00%"
     },
     {
-      "code": "022510",
-      "name": "鹏华丰盛债券A",
-      "daily_return": 2.27,
-      "week_1": -0.47,
-      "month_1": 1.24,
-      "month_3": 5.58,
-      "month_6": 1.14,
-      "year_1": 7.27,
-      "ytd": 7.27,
-      "fee": "0.04%"
-    },
-    {
       "code": "206008",
       "name": "鹏华丰盛债券B",
       "daily_return": 2.27,
@@ -963,6 +951,18 @@ const FUND_DATA_CAT1 = {
       "year_1": 7.26,
       "ytd": 7.26,
       "fee": "0.00%"
+    },
+    {
+      "code": "022510",
+      "name": "鹏华丰盛债券A",
+      "daily_return": 2.27,
+      "week_1": -0.47,
+      "month_1": 1.24,
+      "month_3": 5.58,
+      "month_6": 1.14,
+      "year_1": 7.27,
+      "ytd": 7.27,
+      "fee": "0.03%"
     },
     {
       "code": "001045",
@@ -1070,7 +1070,7 @@ const FUND_DATA_CAT1 = {
       "month_6": -9.01,
       "year_1": -11.55,
       "ytd": -11.55,
-      "fee": "0.08%"
+      "fee": "0.03%"
     },
     {
       "code": "008897",

@@ -248,10 +248,10 @@ const FUND_DATA_MARKET = {
     },
     {
       "name": "次新股",
-      "stock_count": 146,
-      "change_pct": 1.67,
-      "volume": 473685782,
-      "amount": 23787631495,
+      "stock_count": 144,
+      "change_pct": 1.68,
+      "volume": 469541502,
+      "amount": 23423238034,
       "leader_name": "通则康威",
       "leader_change_pct": 10.92
     },
